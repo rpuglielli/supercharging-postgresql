@@ -1,0 +1,42 @@
+# .gitignore for the Postgres + Docker Compose project
+# Tailored for this repository. Keep only what is useful.
+
+# — Operating System —
+.DS_Store
+Thumbs.db
+
+# — IDEs/editors —
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# — Environment variables —
+.env
+.env.*
+!.env.example
+
+# — Logs and temporary files —
+*.log
+logs/
+tmp/
+*.tmp
+
+# — Locally generated data (if you choose bind mounts) —
+# Note: the current docker-compose uses a named volume (postgres_data),
+# so none of this is created in the repository. Keep it here as a precaution in case you change it.
+data/
+postgres-data/
+pgdata/
+.volumes/
+.docker/
+docker-data/
+
+# — Docker Compose —
+# Ignore local overrides
+docker-compose.override.yml
+
+# — Backups/accidental auxiliary files —
+*.out
+*.bak
+*.orig
